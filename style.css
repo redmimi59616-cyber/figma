@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+}
+
+header, footer{
+    height: 70px;
+    background-color: #282829;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.header-logo{
+    width: 50%;
+}
+.header-logo img{
+    width: 40px;
+    height: 40px;
+}
+nav{
+    display: flex;
+    width: 30%;
+    justify-content: space-around;
+
+}
+.mavzu{
+text-align: center;
+margin-top: 94px;
+font-size: 88px;
+}
+
+nav li{
+    font-size: 18px;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin: 94px;
+}
+
+.card-text{
+text-align: start;
+font-size: 14px;
+flex-wrap: wrap;
+width: 393px;
+margin-top: 30px;
+}
+.card-text h2{
+    text-align: center;
+    font-size: 40px;
+}
